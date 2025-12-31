@@ -76,8 +76,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/hex-framework-x.git
-cd hex-framework-x
+git clone https://github.com/BluHExH/New-year-gift
+cd New-year-gift
 
 # Install dependencies
 chmod +x install.sh
@@ -97,8 +97,8 @@ pkg update && pkg upgrade
 pkg install python git curl wget
 
 # Clone the repository
-git clone https://github.com/yourusername/hex-framework-x.git
-cd hex-framework-x
+git clone https://github.com/BluHExH/New-year-gift
+cd New-year-gift
 
 # Install Python dependencies
 pip install -r requirements.txt
@@ -410,23 +410,14 @@ SOFTWARE.
 ## 👥 Team & Credits
 
 **Development Team**
-- Lead Developer: [Your Name]
-- Security Analyst: [Contributor Name]
-- OSINT Researcher: [Contributor Name]
+- Lead Developer: [BluHExH - CYBER17]
 
-**Special Thanks**
-- Termux Community
-- Kali Linux Team
-- Open Source Security Community
-- All contributors and testers
+
+
 
 ---
 
-## 📞 Support & Contact
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/hex-framework-x/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/hex-framework-x/discussions)
-- **Documentation**: [Wiki](https://github.com/yourusername/hex-framework-x/wiki)
 
 ---
 
@@ -448,6 +439,6 @@ Stay safe, stay curious, and always respect privacy.
 
 **[⬆ Back to Top](#-hex-framework-x--new-year-intelligence-suite-2026)**
 
-Made with ❤️ by the HEX FRAMEWORK X Team
+Made with ❤️ by the HEX X CYBER 17
 
 </div>
